@@ -1,0 +1,540 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>SupplyChainPro - Catálogo Corporativo</title>
+
+    <!-- Fuentes personalizadas para esta plantilla -->
+    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link
+        href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
+        rel="stylesheet">
+
+    <!-- Estilos personalizados para esta plantilla -->
+    <link href="css/sb-admin-2.min.css" rel="stylesheet">
+
+    <style>
+        .product-img {
+            width: 64px;
+            height: 64px;
+            object-fit: contain;
+            border: 1px solid #eaecf4;
+            border-radius: 4px;
+            background-color: #fff;
+            padding: 2px;
+        }
+    </style>
+
+</head>
+
+<body id="page-top">
+
+    <!-- Envoltorio de página -->
+    <div id="wrapper">
+
+        <!-- Barra lateral -->
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+
+            <!-- Barra lateral - Marca -->
+            <a class="sidebar-brand d-flex align-items-center justify-content-center" href="index.html">
+                <div class="sidebar-brand-icon rotate-n-15">
+                    <i class="fas fa-laugh-wink"></i>
+                </div>
+                <div class="sidebar-brand-text mx-3">SupplyChainPro</div>
+            </a>
+
+            <!-- Divisor -->
+            <hr class="sidebar-divider my-0">
+
+            <!-- Elemento de navegación - Dashboard -->
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Dashboard</span></a>
+            </li>
+
+            <!-- Divisor -->
+            <hr class="sidebar-divider">
+
+            <!-- Encabezado -->
+            <div class="sidebar-heading">
+                Módulos
+            </div>
+
+            <!-- Elemento de navegación - Catálogo Corporativo -->
+            <li class="nav-item active">
+                <a class="nav-link" href="catalogo.html">
+                    <i class="fas fa-fw fa-box"></i>
+                    <span>Catálogo Corporativo</span></a>
+            </li>
+
+            <!-- Elemento de navegación - Mis Pedidos -->
+            <li class="nav-item">
+                <a class="nav-link" href="mis-pedidos.html">
+                    <i class="fas fa-fw fa-shopping-cart"></i>
+                    <span>Mis Pedidos</span></a>
+            </li>
+
+            <!-- Elemento de navegación - Aprobaciones -->
+            <li class="nav-item">
+                <a class="nav-link" href="aprobaciones.html">
+                    <i class="fas fa-fw fa-check-double text-warning"></i>
+                    <span>Aprobaciones</span></a>
+            </li>
+
+            <!-- Elemento de navegación - Contratos y Precios -->
+            <li class="nav-item">
+                <a class="nav-link" href="contratos.html">
+                    <i class="fas fa-fw fa-file-contract"></i>
+                    <span>Contratos y Precios</span></a>
+            </li>
+
+            <!-- Elemento de navegación - Perfil de Empresa -->
+            <li class="nav-item">
+                <a class="nav-link" href="perfil-empresa.html">
+                    <i class="fas fa-fw fa-building"></i>
+                    <span>Perfil de Empresa</span></a>
+            </li>
+
+            <!-- Divisor -->
+            <hr class="sidebar-divider d-none d-md-block">
+
+            <!-- Alternar barra lateral (Barra lateral) -->
+            <div class="text-center d-none d-md-inline">
+                <button class="rounded-circle border-0" id="sidebarToggle"></button>
+            </div>
+
+        </ul>
+        <!-- Fin de la barra lateral -->
+
+        <!-- Envoltorio de contenido -->
+        <div id="content-wrapper" class="d-flex flex-column">
+
+            <!-- Contenido principal -->
+            <div id="content">
+
+                <!-- Barra superior -->
+                <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow">
+
+                    <!-- Alternar barra lateral (Barra superior) -->
+                    <button id="sidebarToggleTop" class="btn btn-link d-md-none rounded-circle mr-3">
+                        <i class="fa fa-bars"></i>
+                    </button>
+
+                    <!-- Navegación de barra superior -->
+                    <ul class="navbar-nav ml-auto">
+
+                        <!-- Elemento de navegación - Información de usuario -->
+                        <li class="nav-item dropdown no-arrow">
+                            <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button"
+                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                <span class="mr-2 d-none d-lg-inline text-gray-600 small">Matías Polanco -
+                                    Gerente de
+                                    Adquisiciones</span>
+                                <img class="img-profile rounded-circle" src="img/undraw_profile.svg">
+                            </a>
+                            <!-- Menú desplegable - Información de usuario -->
+                            <div class="dropdown-menu dropdown-menu-right shadow animated--grow-in"
+                                aria-labelledby="userDropdown">
+                                <a class="dropdown-item" href="#">
+                                    <i class="fas fa-user fa-sm fa-fw mr-2 text-gray-400"></i>
+                                    Perfil
+                                </a>
+                                <div class="dropdown-divider"></div>
+                                <a class="dropdown-item" href="#">
+                                    <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
+                                    Salir
+                                </a>
+                            </div>
+                        </li>
+
+                        <!-- Elemento de navegación - Carrito -->
+                        <li class="nav-item no-arrow mx-1">
+                            <a class="nav-link" href="#" role="button">
+                                <i class="fas fa-shopping-cart fa-fw text-gray-600"></i>
+                                <!-- Contador - Carrito -->
+                                <span class="badge badge-danger badge-counter" id="cartCounter">0</span>
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </nav>
+                <!-- Fin de la barra superior -->
+
+                <!-- Inicio del contenido de la página -->
+                <div class="container-fluid">
+
+                    <!-- Encabezado de página -->
+                    <h1 class="h3 mb-2 text-gray-800">Catálogo Corporativo</h1>
+                    <p class="mb-4">Seleccione los productos disponibles en su contrato marco.</p>
+
+                    <!-- Ejemplo de DataTales -->
+                    <div class="card shadow mb-4">
+                        <div class="card-header py-3">
+                            <h6 class="m-0 font-weight-bold text-primary">Listado de Productos</h6>
+                        </div>
+                        <div class="card-body">
+                            <div class="table-responsive">
+                                <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
+                                    <thead>
+                                        <tr>
+                                            <th>SKU</th>
+                                            <th>Imagen</th>
+                                            <th>Producto</th>
+                                            <th>Categoría</th>
+                                            <th>Stock</th>
+                                            <th>Precio Lista</th>
+                                            <th>Precio Contrato</th>
+                                            <th>Cantidad</th>
+                                            <th>Acción</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>NB-DELL-001</td>
+                                            <td class="text-center"><img
+                                                    src="img/productos/Laptop Dell Latitude 5420.jpg" alt="Laptop"
+                                                    class="product-img"></td>
+                                            <td>Laptop Dell Latitude 5420</td>
+                                            <td>Computación</td>
+                                            <td><span class="text-success">50+</span></td>
+                                            <td><del>$1.150.000</del></td>
+                                            <td class="font-weight-bold text-primary">$900.000</td>
+                                            <td style="width: 100px;"><input type="number"
+                                                    class="form-control form-control-sm" value="1" min="1"></td>
+                                            <td><button class="btn btn-primary btn-sm" onclick="addToCart()"
+                                                    data-toggle="modal" data-target="#cartModal"><i
+                                                        class="fas fa-cart-plus"></i>
+                                                    Agregar</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>MON-HP-24</td>
+                                            <td class="text-center"><img src="img/productos/Monitor HP 24 IPS.jpg"
+                                                    alt="Monitor" class="product-img"></td>
+                                            <td>Monitor HP 24" IPS</td>
+                                            <td>Periféricos</td>
+                                            <td><span class="text-warning">5</span> (Bajo Stock)</td>
+                                            <td><del>$240.000</del></td>
+                                            <td class="font-weight-bold text-primary">$170.000</td>
+                                            <td style="width: 100px;"><input type="number"
+                                                    class="form-control form-control-sm" value="1" min="1"></td>
+                                            <td><button class="btn btn-primary btn-sm" onclick="addToCart()"
+                                                    data-toggle="modal" data-target="#cartModal"><i
+                                                        class="fas fa-cart-plus"></i>
+                                                    Agregar</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>OFF-PAP-A4</td>
+                                            <td class="text-center"><img src="img/productos/Papel Fotocopia A4.jpeg"
+                                                    alt="Papel" class="product-img"></td>
+                                            <td>Papel Fotocopia A4 (Caja 5 resmas)</td>
+                                            <td>Insumos</td>
+                                            <td><span class="text-success">100+</span></td>
+                                            <td><del>$24.000</del></td>
+                                            <td class="font-weight-bold text-primary">$17.500</td>
+                                            <td style="width: 100px;"><input type="number"
+                                                    class="form-control form-control-sm" value="1" min="1"></td>
+                                            <td><button class="btn btn-primary btn-sm" onclick="addToCart()"
+                                                    data-toggle="modal" data-target="#cartModal"><i
+                                                        class="fas fa-cart-plus"></i>
+                                                    Agregar</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>SRV-RACK-01</td>
+                                            <td class="text-center"><img src="img/productos/Servidor Rack 2U.jpg"
+                                                    alt="Server" class="product-img"></td>
+                                            <td>Servidor Rack 2U</td>
+                                            <td>Infraestructura</td>
+                                            <td><span class="text-danger">1</span> (Cr&iacute;tico)</td>
+                                            <td><del>$5.200.000</del></td>
+                                            <td class="font-weight-bold text-primary">$4.500.000</td>
+                                            <td style="width: 100px;"><input type="number"
+                                                    class="form-control form-control-sm" value="1" min="1"></td>
+                                            <td><button class="btn btn-primary btn-sm" onclick="addToCart()"
+                                                    data-toggle="modal" data-target="#cartModal"><i
+                                                        class="fas fa-cart-plus"></i>
+                                                    Agregar</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>LIC-OFF-365</td>
+                                            <td class="text-center"><img
+                                                    src="img/productos/Licencia Office 365 Business.jpg" alt="Office"
+                                                    class="product-img"></td>
+                                            <td>Licencia Office 365 Business</td>
+                                            <td>Software</td>
+                                            <td><span class="text-success">Ilimitado</span></td>
+                                            <td><del>$140.000</del></td>
+                                            <td class="font-weight-bold text-primary">$115.000</td>
+                                            <td style="width: 100px;"><input type="number"
+                                                    class="form-control form-control-sm" value="1" min="1"></td>
+                                            <td><button class="btn btn-primary btn-sm" onclick="addToCart()"
+                                                    data-toggle="modal" data-target="#cartModal"><i
+                                                        class="fas fa-cart-plus"></i>
+                                                    Agregar</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>PER-MOUSE-01</td>
+                                            <td class="text-center"><img
+                                                    src="img/productos/Mouse-Inalámbrico-Logitech.png" alt="Mouse"
+                                                    class="product-img"></td>
+                                            <td>Mouse Inalámbrico Logitech</td>
+                                            <td>Periféricos</td>
+                                            <td><span class="text-success">80+</span></td>
+                                            <td><del>$25.000</del></td>
+                                            <td class="font-weight-bold text-primary">$18.000</td>
+                                            <td style="width: 100px;"><input type="number"
+                                                    class="form-control form-control-sm" value="1" min="1"></td>
+                                            <td><button class="btn btn-primary btn-sm" onclick="addToCart()"
+                                                    data-toggle="modal" data-target="#cartModal"><i
+                                                        class="fas fa-cart-plus"></i>
+                                                    Agregar</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>PER-KEY-02</td>
+                                            <td class="text-center"><img
+                                                    src="img/productos/Teclado Mecánico Keychron.jpg" alt="Teclado"
+                                                    class="product-img"></td>
+                                            <td>Teclado Mecánico Keychron</td>
+                                            <td>Periféricos</td>
+                                            <td><span class="text-warning">10</span></td>
+                                            <td><del>$90.000</del></td>
+                                            <td class="font-weight-bold text-primary">$75.000</td>
+                                            <td style="width: 100px;"><input type="number"
+                                                    class="form-control form-control-sm" value="1" min="1"></td>
+                                            <td><button class="btn btn-primary btn-sm" onclick="addToCart()"
+                                                    data-toggle="modal" data-target="#cartModal"><i
+                                                        class="fas fa-cart-plus"></i>
+                                                    Agregar</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>MOB-SILLA-01</td>
+                                            <td class="text-center"><img
+                                                    src="img/productos/Silla Ergonómica Herman Miller.jpg" alt="Silla"
+                                                    class="product-img"></td>
+                                            <td>Silla Ergonómica Herman Miller</td>
+                                            <td>Mobiliario</td>
+                                            <td><span class="text-success">20</span></td>
+                                            <td><del>$1.200.000</del></td>
+                                            <td class="font-weight-bold text-primary">$950.000</td>
+                                            <td style="width: 100px;"><input type="number"
+                                                    class="form-control form-control-sm" value="1" min="1"></td>
+                                            <td><button class="btn btn-primary btn-sm" onclick="addToCart()"
+                                                    data-toggle="modal" data-target="#cartModal"><i
+                                                        class="fas fa-cart-plus"></i>
+                                                    Agregar</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>MOB-ESCR-02</td>
+                                            <td class="text-center"><img
+                                                    src="img/productos/Escritorio-Ajustable-Altura.png" alt="Escritorio"
+                                                    class="product-img"></td>
+                                            <td>Escritorio Ajustable Altura</td>
+                                            <td>Mobiliario</td>
+                                            <td><span class="text-success">15</span></td>
+                                            <td><del>$450.000</del></td>
+                                            <td class="font-weight-bold text-primary">$380.000</td>
+                                            <td style="width: 100px;"><input type="number"
+                                                    class="form-control form-control-sm" value="1" min="1"></td>
+                                            <td><button class="btn btn-primary btn-sm" onclick="addToCart()"
+                                                    data-toggle="modal" data-target="#cartModal"><i
+                                                        class="fas fa-cart-plus"></i>
+                                                    Agregar</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>STO-HDD-2TB</td>
+                                            <td class="text-center"><img src="img/productos/Disco Duro Externo 2TB.jpg"
+                                                    alt="HDD" class="product-img"></td>
+                                            <td>Disco Duro Externo 2TB</td>
+                                            <td>Almacenamiento</td>
+                                            <td><span class="text-success">100+</span></td>
+                                            <td><del>$80.000</del></td>
+                                            <td class="font-weight-bold text-primary">$65.000</td>
+                                            <td style="width: 100px;"><input type="number"
+                                                    class="form-control form-control-sm" value="1" min="1"></td>
+                                            <td><button class="btn btn-primary btn-sm" onclick="addToCart()"
+                                                    data-toggle="modal" data-target="#cartModal"><i
+                                                        class="fas fa-cart-plus"></i>
+                                                    Agregar</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>NET-ROUTER-06</td>
+                                            <td class="text-center"><img src="img/productos/Router-WiFi-6-Cisco.png"
+                                                    alt="Router" class="product-img"></td>
+                                            <td>Router WiFi 6 Cisco</td>
+                                            <td>Redes</td>
+                                            <td><span class="text-warning">8</span></td>
+                                            <td><del>$280.000</del></td>
+                                            <td class="font-weight-bold text-primary">$220.000</td>
+                                            <td style="width: 100px;"><input type="number"
+                                                    class="form-control form-control-sm" value="1" min="1"></td>
+                                            <td><button class="btn btn-primary btn-sm" onclick="addToCart()"
+                                                    data-toggle="modal" data-target="#cartModal"><i
+                                                        class="fas fa-cart-plus"></i>
+                                                    Agregar</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>PRT-EPSON-01</td>
+                                            <td class="text-center"><img
+                                                    src="img/productos/Impresora Multifuncional Epson.jpg"
+                                                    alt="Impresora" class="product-img"></td>
+                                            <td>Impresora Multifuncional Epson</td>
+                                            <td>Impresi&oacute;n</td>
+                                            <td><span class="text-success">30</span></td>
+                                            <td><del>$350.000</del></td>
+                                            <td class="font-weight-bold text-primary">$290.000</td>
+                                            <td style="width: 100px;"><input type="number"
+                                                    class="form-control form-control-sm" value="1" min="1"></td>
+                                            <td><button class="btn btn-primary btn-sm" onclick="addToCart()"
+                                                    data-toggle="modal" data-target="#cartModal"><i
+                                                        class="fas fa-cart-plus"></i>
+                                                    Agregar</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>PRT-TONER-85A</td>
+                                            <td class="text-center"><img src="img/productos/Toner HP 85A.jpg"
+                                                    alt="Toner" class="product-img"></td>
+                                            <td>Toner HP 85A</td>
+                                            <td>Insumos</td>
+                                            <td><span class="text-success">200+</span></td>
+                                            <td><del>$60.000</del></td>
+                                            <td class="font-weight-bold text-primary">$45.000</td>
+                                            <td style="width: 100px;"><input type="number"
+                                                    class="form-control form-control-sm" value="1" min="1"></td>
+                                            <td><button class="btn btn-primary btn-sm" onclick="addToCart()"
+                                                    data-toggle="modal" data-target="#cartModal"><i
+                                                        class="fas fa-cart-plus"></i>
+                                                    Agregar</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>AV-PROY-4K</td>
+                                            <td class="text-center"><img src="img/productos/Proyector Epson 4K.jpg"
+                                                    alt="Proyector" class="product-img"></td>
+                                            <td>Proyector Epson 4K</td>
+                                            <td>Audiovisual</td>
+                                            <td><span class="text-danger">2</span> (Cr&iacute;tico)</td>
+                                            <td><del>$1.500.000</del></td>
+                                            <td class="font-weight-bold text-primary">$1.200.000</td>
+                                            <td style="width: 100px;"><input type="number"
+                                                    class="form-control form-control-sm" value="1" min="1"></td>
+                                            <td><button class="btn btn-primary btn-sm" onclick="addToCart()"
+                                                    data-toggle="modal" data-target="#cartModal"><i
+                                                        class="fas fa-cart-plus"></i>
+                                                    Agregar</button></td>
+                                        </tr>
+                                        <tr>
+                                            <td>AV-HDMI-2M</td>
+                                            <td class="text-center"><img src="img/productos/Cable HDMI 2m.jpg"
+                                                    alt="Cable" class="product-img"></td>
+                                            <td>Cable HDMI 2m</td>
+                                            <td>Accesorios</td>
+                                            <td><span class="text-success">500+</span></td>
+                                            <td><del>$8.000</del></td>
+                                            <td class="font-weight-bold text-primary">$5.000</td>
+                                            <td style="width: 100px;"><input type="number"
+                                                    class="form-control form-control-sm" value="1" min="1"></td>
+                                            <td><button class="btn btn-primary btn-sm" onclick="addToCart()"
+                                                    data-toggle="modal" data-target="#cartModal"><i
+                                                        class="fas fa-cart-plus"></i>
+                                                    Agregar</button></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- /.container-fluid -->
+
+            </div>
+            <!-- Fin del contenido principal -->
+
+            <!-- Pie de página -->
+            <footer class="sticky-footer bg-white">
+                <div class="container my-auto">
+                    <div class="copyright text-center my-auto">
+                        <span>Copyright &copy; SupplyChainPro 2025</span>
+                    </div>
+                </div>
+            </footer>
+            <!-- Fin del pie de página -->
+
+        </div>
+        <!-- Fin del envoltorio de contenido -->
+
+    </div>
+    <!-- Fin del envoltorio de página -->
+
+    <!-- Botón de desplazamiento hacia arriba -->
+    <a class="scroll-to-top rounded" href="#page-top">
+        <i class="fas fa-angle-up"></i>
+    </a>
+
+    <!-- Modal del carrito -->
+    <div class="modal fade" id="cartModal" tabindex="-1" role="dialog" aria-labelledby="cartModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="cartModalLabel">Producto Agregado</h5>
+                    <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">Se ha agregado 1 unidad al carrito de compras.</div>
+                <div class="modal-footer">
+                    <button class="btn btn-success" type="button" data-dismiss="modal">Continuar Compra</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de cierre de sesión -->
+    <div class="modal fade" id="logoutModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Ready to Leave?</h5>
+                    <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">Select "Logout" below if you are ready to end your current session.</div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
+                    <a class="btn btn-primary" href="login.html">Logout</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript principal de Bootstrap -->
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Plugin JavaScript principal -->
+    <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
+
+    <!-- Scripts personalizados para todas las páginas -->
+    <script src="js/sb-admin-2.min.js"></script>
+
+    <script>
+        var cartCount = 0;
+        function addToCart() {
+            cartCount++;
+            document.getElementById('cartCounter').innerText = cartCount;
+        }
+    </script>
+
+</body>
+
+</html>

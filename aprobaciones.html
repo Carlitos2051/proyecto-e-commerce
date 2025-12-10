@@ -1,0 +1,442 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>SupplyChainPro - Aprobaciones</title>
+
+    <!-- Fuentes personalizadas para esta plantilla -->
+    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link
+        href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
+        rel="stylesheet">
+
+    <!-- Estilos personalizados para esta plantilla -->
+    <link href="css/sb-admin-2.min.css" rel="stylesheet">
+
+</head>
+
+<body id="page-top">
+
+    <!-- Envoltorio de página -->
+    <div id="wrapper">
+
+        <!-- Barra lateral -->
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+
+            <!-- Barra lateral - Marca -->
+            <a class="sidebar-brand d-flex align-items-center justify-content-center" href="index.html">
+                <div class="sidebar-brand-icon rotate-n-15">
+                    <i class="fas fa-laugh-wink"></i>
+                </div>
+                <div class="sidebar-brand-text mx-3">SupplyChainPro</div>
+            </a>
+
+            <!-- Divisor -->
+            <hr class="sidebar-divider my-0">
+
+            <!-- Elemento de navegación - Dashboard -->
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Dashboard</span></a>
+            </li>
+
+            <!-- Divisor -->
+            <hr class="sidebar-divider">
+
+            <!-- Encabezado -->
+            <div class="sidebar-heading">
+                Módulos
+            </div>
+
+            <!-- Nav Item - Catálogo Corporativo -->
+            <li class="nav-item">
+                <a class="nav-link" href="Catálogo.html">
+                    <i class="fas fa-fw fa-box"></i>
+                    <span>Catálogo Corporativo</span></a>
+            </li>
+
+            <!-- Elemento de navegación - Mis Pedidos -->
+            <li class="nav-item">
+                <a class="nav-link" href="mis-pedidos.html">
+                    <i class="fas fa-fw fa-shopping-cart"></i>
+                    <span>Mis Pedidos</span></a>
+            </li>
+
+            <!-- Elemento de navegación - Aprobaciones -->
+            <li class="nav-item active">
+                <a class="nav-link" href="aprobaciones.html">
+                    <i class="fas fa-fw fa-check-double text-warning"></i>
+                    <span>Aprobaciones</span></a>
+            </li>
+
+            <!-- Elemento de navegación - Contratos y Precios -->
+            <li class="nav-item">
+                <a class="nav-link" href="contratos.html">
+                    <i class="fas fa-fw fa-file-contract"></i>
+                    <span>Contratos y Precios</span></a>
+            </li>
+
+            <!-- Elemento de navegación - Perfil de Empresa -->
+            <li class="nav-item">
+                <a class="nav-link" href="perfil-empresa.html">
+                    <i class="fas fa-fw fa-building"></i>
+                    <span>Perfil de Empresa</span></a>
+            </li>
+
+            <!-- Divisor -->
+            <hr class="sidebar-divider d-none d-md-block">
+
+            <!-- Alternar barra lateral (Barra lateral) -->
+            <div class="text-center d-none d-md-inline">
+                <button class="rounded-circle border-0" id="sidebarToggle"></button>
+            </div>
+
+        </ul>
+        <!-- Fin de la barra lateral -->
+
+        <!-- Envoltorio de contenido -->
+        <div id="content-wrapper" class="d-flex flex-column">
+
+            <!-- Contenido principal -->
+            <div id="content">
+
+                <!-- Barra superior -->
+                <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow">
+
+                    <!-- Alternar barra lateral (Barra superior) -->
+                    <button id="sidebarToggleTop" class="btn btn-link d-md-none rounded-circle mr-3">
+                        <i class="fa fa-bars"></i>
+                    </button>
+
+                    <!-- navegación de barra superior -->
+                    <ul class="navbar-nav ml-auto">
+
+                        <!-- Elemento de navegación - Información de usuario -->
+                        <li class="nav-item dropdown no-arrow">
+                            <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button"
+                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                <span class="mr-2 d-none d-lg-inline text-gray-600 small">Matías Polanco - Gerente de
+                                    Adquisiciones</span>
+                                <img class="img-profile rounded-circle" src="img/undraw_profile.svg">
+                            </a>
+                            <!-- Menú desplegable - Información de usuario -->
+                            <div class="dropdown-menu dropdown-menu-right shadow animated--grow-in"
+                                aria-labelledby="userDropdown">
+                                <a class="dropdown-item" href="#">
+                                    <i class="fas fa-user fa-sm fa-fw mr-2 text-gray-400"></i>
+                                    Perfil
+                                </a>
+                                <div class="dropdown-divider"></div>
+                                <a class="dropdown-item" href="#">
+                                    <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
+                                    Salir
+                                </a>
+                            </div>
+                        </li>
+
+                    </ul>
+
+                </nav>
+                <!-- Fin de la barra superior -->
+
+                <!-- Inicio del contenido de la página -->
+                <div class="container-fluid">
+
+                    <!-- Encabezado de página -->
+                    <h1 class="h3 mb-2 text-gray-800">Gestión de Aprobaciones</h1>
+                    <p class="mb-4">Administre las solicitudes de compra pendientes de su equipo.</p>
+
+                    <!-- Ejemplo de DataTales -->
+                    <div class="card shadow mb-4">
+                        <div class="card-header py-3">
+                            <h6 class="m-0 font-weight-bold text-primary">Solicitudes Pendientes</h6>
+                        </div>
+                        <div class="card-body">
+                            <div class="table-responsive">
+                                <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
+                                    <thead>
+                                        <tr>
+                                            <th>ID Pedido</th>
+                                            <th>Solicitante</th>
+                                            <th>Departamento</th>
+                                            <th>Monto Total</th>
+                                            <th>Nivel de AprobaciÃ³n</th>
+                                            <th>Estado</th>
+                                            <th>Acciones</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>#ORD-2025-001</td>
+                                            <td>Carlos Abarca</td>
+                                            <td>TI</td>
+                                            <td>$12.500.000</td>
+                                            <td>Gerencia</td>
+                                            <td><span class="badge badge-warning">Pendiente</span></td>
+                                            <td>
+                                                <button class="btn btn-success btn-circle btn-sm" title="Aprobar"><i
+                                                        class="fas fa-check"></i></button>
+                                                <button class="btn btn-danger btn-circle btn-sm" title="Rechazar"><i
+                                                        class="fas fa-times"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-2025-002</td>
+                                            <td>Nicolás Ríos</td>
+                                            <td>Logística</td>
+                                            <td>$3.200.000</td>
+                                            <td>Jefatura</td>
+                                            <td><span class="badge badge-warning">Pendiente</span></td>
+                                            <td>
+                                                <button class="btn btn-success btn-circle btn-sm" title="Aprobar"><i
+                                                        class="fas fa-check"></i></button>
+                                                <button class="btn btn-danger btn-circle btn-sm" title="Rechazar"><i
+                                                        class="fas fa-times"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-2025-003</td>
+                                            <td>Francisco Aguirre</td>
+                                            <td>Marketing</td>
+                                            <td>$850.000</td>
+                                            <td>Jefatura</td>
+                                            <td><span class="badge badge-success">Aprobado</span></td>
+                                            <td>
+                                                <button class="btn btn-secondary btn-circle btn-sm" disabled><i
+                                                        class="fas fa-check"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-2025-004</td>
+                                            <td>Matías Polanco</td>
+                                            <td>Operaciones</td>
+                                            <td>$45.000.000</td>
+                                            <td>Directorio</td>
+                                            <td><span class="badge badge-warning">Pendiente</span></td>
+                                            <td>
+                                                <button class="btn btn-success btn-circle btn-sm" title="Aprobar"><i
+                                                        class="fas fa-check"></i></button>
+                                                <button class="btn btn-danger btn-circle btn-sm" title="Rechazar"><i
+                                                        class="fas fa-times"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-2025-005</td>
+                                            <td>Leopoldo Abarca</td>
+                                            <td>Recursos Humanos</td>
+                                            <td>$1.200.000</td>
+                                            <td>Jefatura</td>
+                                            <td><span class="badge badge-danger">Rechazado</span></td>
+                                            <td>
+                                                <button class="btn btn-secondary btn-circle btn-sm" disabled><i
+                                                        class="fas fa-times"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-2025-006</td>
+                                            <td>Bruno Díaz</td>
+                                            <td>TI</td>
+                                            <td>$500.000</td>
+                                            <td>Jefatura</td>
+                                            <td><span class="badge badge-warning">Pendiente</span></td>
+                                            <td>
+                                                <button class="btn btn-success btn-circle btn-sm" title="Aprobar"><i
+                                                        class="fas fa-check"></i></button>
+                                                <button class="btn btn-danger btn-circle btn-sm" title="Rechazar"><i
+                                                        class="fas fa-times"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-2025-007</td>
+                                            <td>Felipe Ulloa</td>
+                                            <td>Logística</td>
+                                            <td>$2.100.000</td>
+                                            <td>Gerencia</td>
+                                            <td><span class="badge badge-warning">Pendiente</span></td>
+                                            <td>
+                                                <button class="btn btn-success btn-circle btn-sm" title="Aprobar"><i
+                                                        class="fas fa-check"></i></button>
+                                                <button class="btn btn-danger btn-circle btn-sm" title="Rechazar"><i
+                                                        class="fas fa-times"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-2025-008</td>
+                                            <td>Dany Apaza</td>
+                                            <td>Marketing</td>
+                                            <td>$150.000</td>
+                                            <td>Jefatura</td>
+                                            <td><span class="badge badge-success">Aprobado</span></td>
+                                            <td>
+                                                <button class="btn btn-secondary btn-circle btn-sm" disabled><i
+                                                        class="fas fa-check"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-2025-009</td>
+                                            <td>Bryan Ávila</td>
+                                            <td>Operaciones</td>
+                                            <td>$8.000.000</td>
+                                            <td>Gerencia</td>
+                                            <td><span class="badge badge-warning">Pendiente</span></td>
+                                            <td>
+                                                <button class="btn btn-success btn-circle btn-sm" title="Aprobar"><i
+                                                        class="fas fa-check"></i></button>
+                                                <button class="btn btn-danger btn-circle btn-sm" title="Rechazar"><i
+                                                        class="fas fa-times"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-2025-010</td>
+                                            <td>Benjamín Bustos</td>
+                                            <td>Recursos Humanos</td>
+                                            <td>$900.000</td>
+                                            <td>Jefatura</td>
+                                            <td><span class="badge badge-warning">Pendiente</span></td>
+                                            <td>
+                                                <button class="btn btn-success btn-circle btn-sm" title="Aprobar"><i
+                                                        class="fas fa-check"></i></button>
+                                                <button class="btn btn-danger btn-circle btn-sm" title="Rechazar"><i
+                                                        class="fas fa-times"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-2025-011</td>
+                                            <td>Matías Contreras</td>
+                                            <td>TI</td>
+                                            <td>$4.500.000</td>
+                                            <td>Gerencia</td>
+                                            <td><span class="badge badge-warning">Pendiente</span></td>
+                                            <td>
+                                                <button class="btn btn-success btn-circle btn-sm" title="Aprobar"><i
+                                                        class="fas fa-check"></i></button>
+                                                <button class="btn btn-danger btn-circle btn-sm" title="Rechazar"><i
+                                                        class="fas fa-times"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-2025-012</td>
+                                            <td>Mauricio Paredes</td>
+                                            <td>Logística</td>
+                                            <td>$600.000</td>
+                                            <td>Jefatura</td>
+                                            <td><span class="badge badge-success">Aprobado</span></td>
+                                            <td>
+                                                <button class="btn btn-secondary btn-circle btn-sm" disabled><i
+                                                        class="fas fa-check"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-2025-013</td>
+                                            <td>Román Rojas</td>
+                                            <td>Marketing</td>
+                                            <td>$350.000</td>
+                                            <td>Jefatura</td>
+                                            <td><span class="badge badge-danger">Rechazado</span></td>
+                                            <td>
+                                                <button class="btn btn-secondary btn-circle btn-sm" disabled><i
+                                                        class="fas fa-times"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-2025-014</td>
+                                            <td>Ronald Morris</td>
+                                            <td>Operaciones</td>
+                                            <td>$12.000.000</td>
+                                            <td>Directorio</td>
+                                            <td><span class="badge badge-warning">Pendiente</span></td>
+                                            <td>
+                                                <button class="btn btn-success btn-circle btn-sm" title="Aprobar"><i
+                                                        class="fas fa-check"></i></button>
+                                                <button class="btn btn-danger btn-circle btn-sm" title="Rechazar"><i
+                                                        class="fas fa-times"></i></button>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>#ORD-2025-015</td>
+                                            <td>Ángel David Revilla</td>
+                                            <td>Recursos Humanos</td>
+                                            <td>$250.000</td>
+                                            <td>Jefatura</td>
+                                            <td><span class="badge badge-warning">Pendiente</span></td>
+                                            <td>
+                                                <button class="btn btn-success btn-circle btn-sm" title="Aprobar"><i
+                                                        class="fas fa-check"></i></button>
+                                                <button class="btn btn-danger btn-circle btn-sm" title="Rechazar"><i
+                                                        class="fas fa-times"></i></button>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- /.container-fluid -->
+
+            </div>
+            <!-- Fin del contenido principal -->
+
+            <!-- Pie de página -->
+            <footer class="sticky-footer bg-white">
+                <div class="container my-auto">
+                    <div class="copyright text-center my-auto">
+                        <span>Copyright &copy; SupplyChainPro 2025</span>
+                    </div>
+                </div>
+            </footer>
+            <!-- Fin del pie de página -->
+
+        </div>
+        <!-- Fin del envoltorio de contenido -->
+
+    </div>
+    <!-- Fin del envoltorio de página -->
+
+    <!-- Botón de desplazamiento hacia arriba -->
+    <a class="scroll-to-top rounded" href="#page-top">
+        <i class="fas fa-angle-up"></i>
+    </a>
+
+    <!-- Salir Modal-->
+    <div class="modal fade" id="SalirModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Ready to Leave?</h5>
+                    <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">Select "Salir" below if you are ready to end your current session.</div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
+                    <a class="btn btn-primary" href="login.html">Salir</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript principal de Bootstrap -->
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Plugin JavaScript principal -->
+    <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
+
+    <!-- Scripts personalizados para todas las p&aacute;ginas -->
+    <script src="js/sb-admin-2.min.js"></script>
+
+</body>
+
+</html>
